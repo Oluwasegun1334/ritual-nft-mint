@@ -2,7 +2,7 @@
 
 > 99 unique genesis artifacts forged on **Ritual Chain** (Chain ID 1979) — the first L1 with enshrined AI precompiles.
 
-*seen by mmorgs*
+
 
 ## ✨ Features
 
